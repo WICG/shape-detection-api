@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/shape-detection-api" rel="canonical">
-  <meta content="4a3d3eff14851540fd2b5990990daf8e866770de" name="revision">
+  <meta content="f9dec3b5e3724e3d1c0e4e6b928cf427fd65296d" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -903,7 +903,7 @@ pre[highlight], pre.highlight {
   <div class="head">
    <h1 class="no-ref p-name" id="title">Accelerated Shape Detection in Images</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-12-23">23 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-28">28 December 2026</time></p>
    <div data-fill-with="spec-metadata">
     <dl>
      <dt>This version:
@@ -1229,7 +1229,7 @@ interface <dfn class="dfn-paneled idl-code" data-dfn-type="interface" data-expor
   
     <dt><dfn class="dfn-paneled idl-code" data-dfn-for="BarcodeFormat" data-dfn-type="enum-value" data-export data-lt="&quot;code_39&quot;|code_39" id="dom-barcodeformat-code_39"><code>code_39</code></dfn>
     <dd>This part talks about the <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="code-39">Code 39</dfn> barcode. It is a discrete and variable-length barcode type.
-  <a data-link-type="biblio" href="#biblio-iso16388" title="nformation technology -- Automatic identification and data capture techniques -- Code 39 bar code symbology specification">[iso16388]</a>
+  <a data-link-type="biblio" href="#biblio-iso16388" title="Information technology -- Automatic identification and data capture techniques -- Code 39 bar code symbology specification">[iso16388]</a>
   
     <dt><dfn class="dfn-paneled idl-code" data-dfn-for="BarcodeFormat" data-dfn-type="enum-value" data-export data-lt="&quot;code_93&quot;|code_93" id="dom-barcodeformat-code_93"><code>code_93</code></dfn>
     <dd> Code 93 is a linear, continuous symbology with a variable length following <a data-link-type="biblio" href="#biblio-bc5" title="ANSI/AIM-BC5, Uniform Symbol Specification - Code 93">[bc5]</a>. It offers a larger information density than <a data-link-type="dfn" href="#code-128" id="ref-for-code-128">Code 128</a> and the visually similar <a data-link-type="dfn" href="#code-39" id="ref-for-code-39">Code 39</a>. Code 93 is used primarily by Canada Post to encode supplementary delivery information.
@@ -1538,17 +1538,17 @@ barcodeDetector.detect(theImage)
    <dt id="biblio-iso15417">[ISO15417]
    <dd><a href="https://www.iso.org/standard/43896.html"><cite>Information technology -- Automatic identification and data capture techniques -- Code 128 bar code symbology specification</cite></a>. June 2007. URL: <a href="https://www.iso.org/standard/43896.html">https://www.iso.org/standard/43896.html</a>
    <dt id="biblio-iso15420">[ISO15420]
-   <dd><a href="https://www.iso.org/standard/46143.html"><cite>Information technology -- Automatic identification and data capture techniques -- EAN/UPC bar code symbology specification</cite></a>. Decemver 2009. URL: <a href="https://www.iso.org/standard/46143.html">https://www.iso.org/standard/46143.html</a>
+   <dd><a href="https://www.iso.org/standard/46143.html"><cite>Information technology -- Automatic identification and data capture techniques -- EAN/UPC bar code symbology specification</cite></a>. December 2009. URL: <a href="https://www.iso.org/standard/46143.html">https://www.iso.org/standard/46143.html</a>
    <dt id="biblio-iso15438">[ISO15438]
    <dd><a href="https://www.iso.org/standard/65502.html"><cite>Information technology -- Automatic identification and data capture techniques -- PDF417 bar code symbology specification</cite></a>. September 2015. URL: <a href="https://www.iso.org/standard/65502.html">https://www.iso.org/standard/65502.html</a>
    <dt id="biblio-iso16022">[ISO16022]
    <dd><a href="https://www.iso.org/standard/44230.html"><cite>Information technology -- Automatic identification and data capture techniques -- Data Matrix bar code symbology specification</cite></a>. September 2009. URL: <a href="https://www.iso.org/standard/44230.html">https://www.iso.org/standard/44230.html</a>
    <dt id="biblio-iso16388">[ISO16388]
-   <dd><a href="https://www.iso.org/standard/43897.html"><cite>nformation technology -- Automatic identification and data capture techniques -- Code 39 bar code symbology specification</cite></a>. May 2007. URL: <a href="https://www.iso.org/standard/43897.html">https://www.iso.org/standard/43897.html</a>
+   <dd><a href="https://www.iso.org/standard/43897.html"><cite>Information technology -- Automatic identification and data capture techniques -- Code 39 bar code symbology specification</cite></a>. May 2007. URL: <a href="https://www.iso.org/standard/43897.html">https://www.iso.org/standard/43897.html</a>
    <dt id="biblio-iso18004">[ISO18004]
    <dd><a href="https://www.iso.org/standard/62021.html"><cite>Information technology -- Automatic identification and data capture techniques -- QR Code bar code symbology specification</cite></a>. February 2015. URL: <a href="https://www.iso.org/standard/62021.html">https://www.iso.org/standard/62021.html</a>
    <dt id="biblio-iso24778">[ISO24778]
-   <dd><a href="https://www.iso.org/standard/62021.html"><cite>Information technology -- Automatic identification and data capture techniques -- Aztec Code bar code symbology specification</cite></a>. February 2008. URL: <a href="https://www.iso.org/standard/62021.html">https://www.iso.org/standard/62021.html</a>
+   <dd><a href="https://www.iso.org/standard/41548.html"><cite>Information technology -- Automatic identification and data capture techniques -- Aztec Code bar code symbology specification</cite></a>. February 2008. URL: <a href="https://www.iso.org/standard/41548.html">https://www.iso.org/standard/41548.html</a>
    <dt id="biblio-text-detection-api">[TEXT-DETECTION-API]
    <dd><a href="https://wicg.github.io/shape-detection-api/text.html"><cite>Accelerated Text Detection in Images</cite></a>. Draft Community Group Report. URL: <a href="https://wicg.github.io/shape-detection-api/text.html">https://wicg.github.io/shape-detection-api/text.html</a>
   </dl>
