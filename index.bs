@@ -305,7 +305,7 @@ dictionary DetectedBarcode {
   <dt><dfn enum-value for="BarcodeFormat">`code_93`</dfn></dt>
   <dd> Code 93 is a linear, continuous symbology with a variable length following [[bc5]]. It offers a larger information density than <a>Code 128</a> and the visually similar <a>Code 39</a>. Code 93 is used primarily by Canada Post to encode supplementary delivery information.</dd>
   <dt><dfn enum-value for="BarcodeFormat">`codabar`</dfn></dt>
-  <dd>Codabar is a linear barcode symbology developed in 1972 by Pitney Bowes Corp. (
+  <dd>Codabar is a linear barcode symbology developed in 1972 by Pitney Bowes Corp.
   </dd>
 
   <dt><dfn enum-value for="BarcodeFormat">`data_matrix`</dfn></dt>
