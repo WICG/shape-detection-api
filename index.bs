@@ -35,10 +35,10 @@ table td, table th {
 
 # Introduction # {#introduction}
 
-Photos and images constitute the largest chunk of the Web, and many include recognisable features, such as human faces or barcordes/QR codes. Detecting these features is computationally expensive, but would lead to interesting use cases e.g. face tagging, or web URL redirection. While hardware manufacturers have been supporting these features for a long time, Web Apps do not yet have access to these hardware capabilities, which makes the use of computationally demanding libraries necessary.
+Photos and images constitute the largest chunk of the Web, and many include recognisable features, such as human faces or barcodes/QR codes. Detecting these features is computationally expensive, but would lead to interesting use cases e.g. face tagging, or web URL redirection. While hardware manufacturers have been supporting these features for a long time, Web Apps do not yet have access to these hardware capabilities, which makes the use of computationally demanding libraries necessary.
 
 <p class="note">
-Text Detection, despite being an interesting field, is not considered stable enough across neither computing platforms nor character sets to be standarized in the context of this document. For reference a sister informative specification is kept in [[TEXT-DETECTION-API]].
+Text Detection, despite being an interesting field, is not considered stable enough across either computing platforms or character sets to be standardized in the context of this document. For reference a sister informative specification is kept in [[TEXT-DETECTION-API]].
 </p>
 
 ## Shape detection use cases ## {#use-cases}
